@@ -1,4 +1,5 @@
-import Todo from "./assets/Todo.jpeg";
+import Carbon from "./assets/Carbon.jpeg";
+import Clearday from "./assets/Clearday.jpeg";
 import Chat from "./assets/Chat.jpeg";
 import PortfolioShot from "./assets/Portfolio.jpeg";
 
@@ -41,18 +42,19 @@ export const projects: Project[] = [
     title: "Carbon Invoices",
     description:
       "Multi-tenant invoicing SaaS with Postgres row-level security, PDF invoices, VAT handling and full CI. In production and used by 2 businesses.",
+    image: Carbon,
     category: "Fullstack",
     tags: ["TypeScript", "React", "Node.js", "PostgreSQL", "Docker"],
-    note: "Source code available on request",
+    live: "https://carboninvoices.co.za/",
   },
   {
-    title: "Todo App",
-    description: "Task manager with realtime sync and auth.",
-    image: Todo,
+    title: "Clearday",
+    description: "Debt and installment tracker that shows what's going out each payday and the month you'll be debt-free.",
+    image: Clearday,
     category: "Fullstack",
-    tags: ["React", "Firebase"],
-    repo: "https://github.com/Nasiefk14/React-Firebase-Todo",
-    live: "https://react-todo-7dce0.web.app",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Prisma"],
+    repo: "https://github.com/Nasiefk14/clearday",
+    live: "https://clearday-omega.vercel.app",
   },
   {
     title: "Chat App",
@@ -88,7 +90,7 @@ export const services = [
   {
     title: "Frontend Development",
     description: "Responsive interfaces in React, Svelte and Tailwind CSS, from dashboards to mobile-first features.",
-    image: Todo,
+    image: Clearday,
   },
   {
     title: "AI-Assisted Delivery",
